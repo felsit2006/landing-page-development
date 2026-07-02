@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prosperum | Financial Planning & Investment Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="logo">
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 2L36 11V29L20 38L4 29V11L20 2Z" stroke="#C99A3D" stroke-width="1.5"/>
+        <path d="M20 9L29 14.5V25.5L20 31L11 25.5V14.5L20 9Z" stroke="#C99A3D" stroke-width="1.5"/>
+      </svg>
+      <span>PROSPERUM</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-gold btn-small header-cta">Schedule Consultation</a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <h1>Achieve Financial<br>Success &amp; Security</h1>
+      <p>Expert financial planning and investment solutions tailored for your future.</p>
+      <a href="#services" class="btn btn-gold">Learn More</a>
+    </div>
+
+    <div class="hero-icons">
+      <div class="hero-icon-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+      </div>
+      <div class="hero-icon-card hero-icon-card--gold">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6h2c3.3 0 6 2.7 6 6"/><circle cx="17" cy="8" r="2.5"/><path d="M16 14.2c2.3.4 4 2.5 4 5"/></svg>
+      </div>
+      <div class="hero-icon-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V5l8-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Feature cards overlapping hero bottom -->
+  <div class="container feature-cards">
+    <div class="feature-card">
+      <div class="feature-card-top">
+        <span class="feature-icon feature-icon--chart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+        </span>
+        <h3>Wealth Building</h3>
+      </div>
+      <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, seed diam nonummy proatuer.</p>
+      <a href="#" class="btn btn-outline btn-small">Discover More</a>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-card-top">
+        <span class="feature-icon feature-icon--coins">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="2"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+        </span>
+        <h3>Investment Growth</h3>
+      </div>
+      <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, seed diam nonummy proatuer.</p>
+      <a href="#" class="btn btn-outline btn-small">Discover More</a>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-card-top">
+        <span class="feature-icon feature-icon--shield">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="2"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V5l8-3z"/></svg>
+        </span>
+        <h3>Financial Protection</h3>
+      </div>
+      <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, seed diam nonummy proatuer.</p>
+      <a href="#" class="btn btn-outline btn-small">Discover More</a>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTIONS -->
+<section class="solutions" id="services">
+  <div class="container">
+    <h2 class="section-title">Our Financial Solutions</h2>
+
+    <div class="solutions-grid">
+      <article class="solution-card">
+        <div class="solution-media solution-media--retirement">
+          <span class="solution-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+          </span>
+        </div>
+        <div class="solution-body">
+          <h3>Retirement Planning</h3>
+          <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit</p>
+          <a href="#" class="btn btn-gold btn-small">Learn More</a>
+        </div>
+      </article>
+
+      <article class="solution-card">
+        <div class="solution-media solution-media--investment">
+          <span class="solution-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 17l5-5 4 4 8-9"/></svg>
+          </span>
+        </div>
+        <div class="solution-body">
+          <h3>Investment Management</h3>
+          <p>Lorem ipsum dolor sit amet, consectetuer adipiscing</p>
+          <a href="#" class="btn btn-gold btn-small">Learn More</a>
+        </div>
+      </article>
+
+      <article class="solution-card">
+        <div class="solution-media solution-media--wealth">
+          <span class="solution-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V5l8-3z"/></svg>
+          </span>
+        </div>
+        <div class="solution-body">
+          <h3>Wealth Management</h3>
+          <p>Lorem ipsum dolor sit amet, consectetuer adipiscing</p>
+          <a href="#" class="btn btn-gold btn-small">Learn More</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK + CONTACT -->
+<section class="work-contact" id="about">
+  <div class="container work-contact-grid">
+
+    <div class="work-col">
+      <h2 class="section-title">How We Work</h2>
+      <p class="work-intro">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, seed diam nonummy euismod tincidunt et laoreet dolore magna aliquam.</p>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="2"><path d="M8 12h.01M16 12h.01M4 12a8 8 0 1116 0 8 8 0 01-16 0z"/><path d="M9 9c1-1 2-1 3 0M12 9c1-1 2-1 3 0"/></svg>
+          </span>
+          <h4>Initial Consultation</h4>
+          <p>Lorem ipsum dolor sit amet</p>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <span class="step-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+          </span>
+          <h4>Strategic Planning</h4>
+          <p>Lorem ipsum dolor sit amet</p>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <span class="step-icon step-icon--gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+          </span>
+          <h4>Execution</h4>
+          <p>Lorem ipsum dolor sit amet</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-col" id="contact">
+      <div class="contact-card">
+        <h2>Schedule Your<br>Free Consultation</h2>
+        <form id="consult-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Email" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="Phone">
+            </div>
+            <div class="form-field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Subject">
+            </div>
+          </div>
+          <div class="form-field form-field--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="3" placeholder="Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Schedule Consultation</button>
+          <p class="form-note" id="form-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; <span id="year"></span> Prosperum Financial. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
